@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Ecommerce Site</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+      a {
+        margin-right: 15px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      td,
+      th {
+        border: 1px solid black;
+        padding: 10px;
+        vertical-align: middle;
+        text-align: center;
+      }
+
+      img {
+        width: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <p>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">Services</a>
+      <a href="#">Login</a>
+    </p>
+
+    <h1>My Ecommerce Site</h1>
+
+    <!-- Search Bar -->
+    <input type="text" placeholder="Search Guitar ..." />
+    <button>search</button>
+
+    <br /><br />
+
+    <!-- Filters -->
+    <select>
+      <option>Select Make</option>
+      <option>Gibson</option>
+      <option>Fender</option>
+    </select>
+
+    <select>
+      <option>Select Model</option>
+      <option>Les Paul</option>
+      <option>SG</option>
+      <option>Telecaster</option>
+      <option>Stratocaster</option>
+    </select>
+
+    <select>
+      <option>Select Type</option>
+      <option>Electric</option>
+      <option>Acoustic</option>
+    </select>
+
+    <br /><br />
+
+    Select Price:
+    <input type="text" placeholder="from" />
+    <input type="text" placeholder="to" />
+
+    <br /><br />
+
+    <!-- Product Table -->
+    <table>
+      <tr>
+        <th>Image</th>
+        <th>Make</th>
+        <th>Model</th>
+        <th>Type</th>
+        <th>Price</th>
+      </tr>
+
+      <tr>
+        <td>
+          <img
+            src="https://royal.az/cdn/shop/files/Qte_vc10_95_blue-Photoroom.png?v=1741897333&width=600"
+            alt=""
+          />
+        </td>
+        <td>Gibson</td>
+        <td>Les Paul</td>
+        <td>Electric</td>
+        <td>$3.000</td>
+      </tr>
+
+      <tr>
+        <td>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiKj9NFmHRC7gFIOSkw3PkJlsbxYX8q-hQlw&s"
+            alt=""
+          />
+        </td>
+        <td>Gibson</td>
+        <td>SG</td>
+        <td>Electric</td>
+        <td>$1.500</td>
+      </tr>
+
+      <tr>
+        <td>
+          <img
+            src="https://royal.az/cdn/shop/files/vc10_95.png?v=1741897262&width=600"
+            alt=""
+          />
+        </td>
+        <td>Fender</td>
+        <td>Telecaster</td>
+        <td>Electric</td>
+        <td>$2.000</td>
+      </tr>
+
+      <tr>
+        <td>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbG9VMv9YnZn5m2u2cEvorLZj7AOvHx5hEIg&s"
+            alt=""
+          />
+        </td>
+        <td>Fender</td>
+        <td>Stratocaster</td>
+        <td>Electric</td>
+        <td>$2.000</td>
+      </tr>
+    </table>
+  </body>
+</html>

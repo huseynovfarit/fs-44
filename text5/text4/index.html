@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Details Form</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        .container {
+            border: 1px solid #555;
+            padding: 20px;
+            width: 600px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-top: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 250px;
+            padding: 5px;
+            margin-top: 10px;
+        }
+        textarea {
+            height: 100px;
+        }
+        .submit-btn {
+            margin-top: 15px;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3>Personal Details</h3>
+
+    <form>
+        <label>Salutation</label>
+        <select>
+            <option>--None--</option>
+            <option>Mr.</option>
+            <option>Mrs.</option>
+            <option>Ms.</option>
+            <option>Dr.</option>
+        </select>
+        <br>
+
+        <label>First name:</label>
+        <input type="text" name="firstname"><br>
+
+        <label>Last name:</label>
+        <input type="text" name="lastname"><br>
+
+        <label>Gender :</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female" style="margin-left:20px;"> Female
+        <br>
+
+        <label>Email:</label>
+        <input type="email" name="email"><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"><br>
+
+        <label>Address :</label>
+        <textarea name="address"></textarea><br>
+
+        <input type="submit" value="Submit" class="submit-btn">
+    </form>
+
+</div>
+
+</body>
+</html>
